@@ -80,7 +80,7 @@ cat /c/users/guly.desousa/.ssh/alt-github_id_rsa.pub
 ```
 Creamos la SSH desde `(user)/settings/SSH and GPG keys`
 
-![alt text](images/ssh.png)
+![alt text](https://github.com/gulydesousa/udemy-github-actions/blob/main/fundamentals/images/ssh.png)
 
 Comprobar que tenemos acceso por **SSH**
 ```sh
@@ -104,7 +104,7 @@ Nos guia paso a paso para crear el SSH y nos crea el SSH el nuestra cuenta.
 gh auth login
 ```
 
-![alt text](images/sshCLI.png)
+![alt text](https://github.com/gulydesousa/udemy-github-actions/blob/main/fundamentals/images/sshCLI.png)
 
 
 
